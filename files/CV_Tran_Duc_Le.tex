@@ -1,0 +1,307 @@
+\documentclass[10pt]{article}
+\linespread{1.10}
+\usepackage[letterpaper,margin=0.7in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{ragged2e}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+
+\definecolor{sectiongray}{gray}{0.20}
+\hypersetup{colorlinks=true,urlcolor=black,linkcolor=black,
+  pdftitle={Curriculum Vitae - Tran Duc Le},
+  pdfauthor={Tran Duc Le},
+  pdfsubject={Curriculum Vitae}}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize Tran Duc Le \;|\; Curriculum Vitae \;|\; \thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1.25em,itemsep=2.5pt,topsep=2.5pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.55em,itemsep=2.5pt,topsep=2.5pt,parsep=0pt}
+\titleformat{\section}{\large\bfseries\color{sectiongray}}{}{0pt}{}[\vspace{-2pt}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{3.5pt}
+\titleformat{\subsubsection}{\normalsize\itshape\color{sectiongray}}{}{0pt}{}
+\titlespacing*{\subsubsection}{0pt}{4pt}{1pt}
+\newcommand{\cvdate}[1]{\hfill\textit{#1}}
+\newcommand{\pub}[1]{\item \parbox[t]{\linewidth}{#1}}
+\newcommand{\role}[4]{%
+  \Needspace{4\baselineskip}%
+  \noindent\begin{minipage}[t]{0.73\textwidth}\raggedright\textbf{#1}\end{minipage}%
+  \hfill\begin{minipage}[t]{0.25\textwidth}\raggedleft #2\end{minipage}\\
+  \begin{minipage}[t]{0.73\textwidth}\raggedright\textit{#3}\end{minipage}%
+  \hfill\begin{minipage}[t]{0.25\textwidth}\raggedleft\textit{#4}\end{minipage}\\[-1pt]
+}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Tran Duc Le}\\[3pt]
+Assistant Professor | Computer Networking \& Cybersecurity\\[4pt]
+\href{mailto:let@uwstout.edu}{let@uwstout.edu} \;|\; 715-440-5754 \;|\;
+\href{https://tranducle.github.io/}{tranducle.github.io}\\
+{\small
+\href{https://scholar.google.com/citations?user=6nGP2ysAAAAJ}{tinyurl.com/GoogleScholarTranLe} \;|\;
+\href{https://orcid.org/0000-0003-3735-0314}{ORCID: 0000-0003-3735-0314}\\
+\href{https://www.linkedin.com/in/tranducle}{linkedin.com/in/tranducle}
+}
+\end{center}
+
+\vspace{-2pt}
+\section{Academic Profile}
+Cybersecurity scholar and Assistant Professor at the University of Wisconsin-Stout Polytechnic. Research turns technical security evidence into decisions that organizations can act on, with a focus on small and medium-sized enterprises (SMEs) and other organizations with limited security resources. Current work covers NIST-aligned cyber risk scoring, security capability prioritization for SMEs, security analytics, and network and systems defense. Postdoctoral research at the Universit\'e du Qu\'ebec \`a Trois-Rivi\`eres, conducted with information systems and IT management faculty, focused on enterprise and SME cybersecurity. Recent and forthcoming articles appear in \textit{Enterprise Information Systems}, \textit{Technology in Society}, \textit{Cybersecurity}, and \textit{Computer Networks}. Courses taught include computer networking, network security, network administration, malware analysis, and ethical hacking, delivered in person and online with an emphasis on hands-on laboratories.
+
+\section{Research Interests}
+\begin{itemize}
+    \item \textbf{Deployable security analytics}: whether security defenses remain useful under limited staff, telemetry, and budgets; NIST-aligned cyber risk scoring, security capability prioritization for SMEs, user behavior analytics, malicious-content threats, enterprise security analytics, control adoption and security assurance, and cybersecurity workforce competencies.
+    \item \textbf{Network and systems security}: how attacks emerge from network and system behavior; IoT/IIoT intrusion detection, malware propagation and malware traffic analysis, explainable intrusion triage, insider-threat detection, DNS-over-HTTPS tunneling detection, leakage-aware evaluation, and wireless and SDN security.
+    \item \textbf{AI-enabled cyber defense (emerging)}: prompt-injection contagion in multi-agent systems, security of tool-using agents, runtime threat modeling for enterprise generative AI, and human review of automated defensive actions.
+\end{itemize}
+
+\section{Academic Appointments}
+\role{Assistant Professor}{Aug. 2024 to Present}{University of Wisconsin-Stout Polytechnic\\ Department of Mathematics, Statistics \& Computer Science}{Menomonie, Wisconsin, USA}
+\begin{itemize}
+    \item Teach undergraduate computer networking and cybersecurity courses in in-person and online formats; current/recent courses include CNIT-133 Network Fundamentals I, CNIT-134 Network Fundamentals II, and CNIT-383 Network Security.
+    \item Develop hands-on laboratories, network simulations, practical troubleshooting activities, semester projects, and supplemental instructional resources.
+    \item Conduct research in cybersecurity for resource-constrained organizations, security analytics, network security, and AI-enabled cyber defense.
+    \item Contribute to academic advising, ABET-related course evidence, faculty searches, and departmental/university service.
+\end{itemize}
+
+\role{Postdoctoral Researcher}{Jan. 2023 to Jul. 2024}{Universit\'e du Qu\'ebec \`a Trois-Rivi\`eres}{Trois-Rivi\`eres, Qu\'ebec, Canada}
+\begin{itemize}
+    \item Conducted cybersecurity research for SMEs, including user behavior analytics, malicious-content threats, enterprise cybersecurity analytics, and human-centered AI.
+    \item Worked with Prof. Thang Le-Dinh (Information Systems) and Prof. Sylvestre Uwizeyemungu (Information Technology Management) on interdisciplinary research connecting cybersecurity with organizational and enterprise contexts.
+\end{itemize}
+
+\role{Full-Time Lecturer}{Dec. 2018 to Dec. 2022}{University of Science and Technology, The University of Danang}{Danang, Vietnam}
+\begin{itemize}
+    \item Taught Malware Analysis, Network Security, Ethical Hacking, Computer Networking, Network Administration, and Network Technologies; contributed to laboratory instruction and curriculum development.
+    \item Supervised master's students, undergraduate course projects, and capstone projects; typically supervised approximately eight undergraduate capstone students per semester.
+    \item Guided undergraduate scientific research and supported industry-university engagement activities.
+\end{itemize}
+
+\Needspace{14\baselineskip}
+\section{Education}
+\textbf{Doctoral Degree, Electronics, Radio Engineering and Communication Systems} \cvdate{2018}\\
+The Bonch-Bruevich Saint Petersburg State University of Telecommunications, Saint Petersburg, Russia
+\begin{itemize}[leftmargin=1.45em,itemsep=0pt,topsep=2pt,parsep=0pt,partopsep=0pt]
+    \item \textbf{U.S. equivalency:} Ph.D. in Electrical Engineering
+    \item \textbf{Original credential:} Candidate of Technical Sciences (Kandidat Nauk)
+    \item \textbf{Doctoral focus:} Telecommunication Systems, Networks, and Devices
+    \item \textbf{Dissertation:} \textit{Mechanisms for Ensuring QoS in Unlicensed Frequencies for High-Density Wi-Fi Networks}
+    \item \textbf{Supervisor:} Assoc. Prof. Olga Simonina
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Degree of Engineer, Multi-Channel Telecommunication Systems} \cvdate{2014}\\
+The Bonch-Bruevich Saint Petersburg State University of Telecommunications, Saint Petersburg, Russia\\
+Final project: \textit{Analysis of Interconnection in SDN Technology}
+
+\section{Teaching Expertise}
+\textbf{Current/recent U.S. courses taught:}
+\begin{itemize}
+    \item CNIT-133: Network Fundamentals I
+    \item CNIT-134: Network Fundamentals II
+    \item CNIT-383: Network Security
+\end{itemize}
+\textbf{Additional courses previously taught:} Malware Analysis; Network Security; Ethical Hacking; Computer Networking; Network Administration; Network Technologies.\\[2pt]
+\textbf{Student research mentoring:} currently mentoring students in research projects at the University of Wisconsin-Stout Polytechnic.\\[2pt]
+\textbf{Teaching interests (undergraduate and graduate):} introduction to cybersecurity; business data communication and networking; cybersecurity risk and controls for organizations; operating-system, infrastructure, and environment security; penetration testing and ethical hacking; security analytics; digital forensics and incident response.\\[2pt]
+\textbf{Instructional methods and technical environments:} hands-on network/security laboratories, network simulation and emulation, packet/protocol analysis, routing and switching, network troubleshooting, firewall/VPN/IDS concepts, Linux/network administration, attack/defense exercises, practical projects, and research-informed cyber scenarios.
+
+\section{Cybersecurity Education, Outreach, and Technical Resources}
+\begin{itemize}
+    \item \textit{Malicious Traffic Analysis Agent (MTA-Agent)}: PCAP analysis workflow combining \texttt{tshark} extraction, reproducible Wireshark procedures, and Markdown/LaTeX reports. \url{https://malicious-traffic-analysis.vercel.app/}
+    \item \textit{CyberModels Matrix}: Interactive reference platform for eight core statistical models in enterprise cyber risk quantification, with mathematical formulations and worked examples. \url{https://cyber-models-website.vercel.app/}
+    \item \textit{PNETLab Lab Agent}: Multi-agent workflow paired with deterministic verification checks to design, validate, and publish classroom-ready Cisco network emulation labs for PNETLab. \url{https://pnetlab-lab-agent.vercel.app/}
+    \item \textit{CNIT Lab Agent (Networking Fundamentals)}: AI-assisted lab authoring and validation platform with automated topology verification and guided checks for networking courses. \url{https://cnit-lab-agent-site.vercel.app/}
+    \item \textit{Agentic Architectures}: Interactive field guide to 35 AI agent design patterns across eight architectural families; each entry covers how the pattern works, its trade-offs, and how to implement it. \url{https://agentic-architectures.vercel.app/}
+    \item \textit{Cyber Security University}: Free learn-by-doing cybersecurity resource hub covering foundational skills, red-team and blue-team learning paths, CTF practice, labs, and career development. \url{https://csuc-website.vercel.app/}
+    \item \textit{The Paper Formula Book}: Interactive academic writing and research mentoring platform with move-by-move rhetorical formulas, section templates, section builders, and worked examples. \url{https://paperformula.vercel.app/}
+    \item \textit{Le-Puchin Cybersecurity Blog}: Author of a technical blog covering network security, malware analysis, digital forensics, security fundamentals, and practical cybersecurity learning resources. \url{https://lepuchin.com/}
+\end{itemize}
+
+\section{Selected Publications and Scholarly Outputs}
+{\small This selection covers organizational cyber risk and enterprise and SME security, security analytics, network and systems security, and AI security, together with related information systems research. The full publication record is available on Google Scholar and the personal academic website.\par}
+
+\subsection*{Refereed Journal Articles}
+\subsubsection*{Organizational Cyber Risk, Enterprise Security, and Information Systems}
+\begin{enumerate}[label={\textbf{J\arabic*.}},leftmargin=2.8em,series=journals]
+\pub{\textbf{Le, Tran Duc}, Do, P. H., Dinh, T. D., Pham, V. D., and Nguyen, T. L. Q. ``Proportionate Defense: A NIST-Aligned Cyber Risk Scoring Model for Resource-Constrained Enterprises.'' \textit{Enterprise Information Systems}, article 2750207, 2026. DOI: 10.1080/17517575.2026.2750207.}
+\pub{\textbf{Le, Tran Duc} and Dinh, T. D. ``Security-by-Transformation: A Capability Prioritization Framework for Resource-Constrained SMEs.'' \textit{Journal of Telecommunications and the Digital Economy}, 14(3), 18-49, 2026. DOI: 10.18080/jtde.v14n3.1480.}
+\pub{Vu, M. C., Le-Dinh, T., \textbf{Le, Tran Duc}, and Nguyen, N. K. L. ``Archetypes of Digital Entrepreneurs: Integrating the Big Five and META Theories with Technological Advancements.'' \textit{Journal of Innovation and Entrepreneurship}, 2026. DOI: 10.1186/s13731-026-00711-z.}
+\pub{\textbf{Le, Tran Duc}, Le-Dinh, T., and Uwizeyemungu, S. ``A cybersecurity framework for enhancing small and medium-sized enterprises (SMEs) security posture using user behaviour analytics.'' \textit{Enterprise Information Systems}, 19(10), article 2529282, 2025. DOI: 10.1080/17517575.2025.2529282.}
+\pub{Dinh, T. D., \textbf{Le, Tran Duc}, Nguyen, T. T. H., and Do, H. G. ``A Lightweight Zero-Trust Architecture Implementation for Enhancing Cybersecurity in Small and Medium-Sized Enterprises.'' \textit{Journal of Telecommunications and the Digital Economy}, 13(3), 2025. DOI: 10.18080/jtde.v13n3.1284.}
+\pub{\textbf{Le, Tran Duc}, Le-Dinh, T., and Uwizeyemungu, S. ``Cybersecurity Analytics for the Enterprise Environment: A Systematic Literature Review.'' \textit{Electronics}, 14(11), 2252, 2025. DOI: 10.3390/electronics14112252.}
+\pub{Le-Dinh, T., \textbf{Le, Tran Duc}, and Labelle, F. ``Digital Technologies in the Circular Economy: A Bibliometric Analysis.'' \textit{Journal of Trade Science}, 2025. DOI: 10.1108/JTS-04-2025-0016.}
+\pub{Le-Dinh, T., \textbf{Le, Tran Duc}, Uwizeyemungu, S., and Pelletier, C. ``Human-Centered Artificial Intelligence in Higher Education: A Framework for Systematic Literature Reviews.'' \textit{Information}, 16(3), 240, 2025.}
+\pub{\textbf{Le, Tran Duc}, Le-Dinh, T., and Uwizeyemungu, S. ``Search Engine Optimization Poisoning: A Cybersecurity Threat Analysis and Mitigation Strategies for Small and Medium-sized Enterprises.'' \textit{Technology in Society}, 76, 102470, 2024.}
+\end{enumerate}
+
+\subsubsection*{Security Analytics, Network Security, and AI Security}
+\begin{enumerate}[label={\textbf{J\arabic*.}},leftmargin=2.8em,resume*=journals]
+\pub{\textbf{Le, Tran Duc}, Arifuzzaman, M., Bao, Y., and Dinh, T. D. ``DNSAGuard: Leakage-aware evaluation of identifier-stripped packet-size and inter-arrival-time sequences for DNS over HTTPS tunneling detection.'' \textit{Computer Networks}, 293, 112956, 2027 (available online Nov. 2026). DOI: 10.1016/j.comnet.2026.112956.}
+\pub{\textbf{Le, Tran Duc}, Dinh, T. D., Nguyen, T. L. Q., and Nguyen, C. D. ``Cross-layer contagion of prompt injections in multi-agent swarms: a multiplex microscopic Markov chain approach.'' \textit{Cybersecurity}, 9, article 191, 2026. DOI: 10.1186/s42400-026-00628-w.}
+\pub{\textbf{Le, Tran Duc}, Arifuzzaman, M., and Bao, Y. ``TRACE: Feature-Space Feasible Action Contracts for Explainable Intrusion Triage.'' \textit{Electronics}, 15(15), 3291, 2026. DOI: 10.3390/electronics15153291.}
+\pub{\textbf{Le, Tran Duc}, Bao, Y., and Arifuzzaman, M. ``X-GATE: Attribution-Aware Distillation and Hardening for Compressed Edge-IIoT Intrusion Detection.'' \textit{Electronics}, 15(11), 2284, 2026. DOI: 10.3390/electronics15112284.}
+\pub{Do, P. H., \textbf{Le, Tran Duc}, Dinh, T. D., and Pham, V. D. ``Classifying IoT Botnet Attacks with Kolmogorov-Arnold Networks: A Comparative Analysis of Architectural Variations.'' \textit{IEEE Access}, 13, 16072-16093, 2025.}
+\pub{Do, P. H., \textbf{Le, Tran Duc}, Vishnevsky, V., Berezkin, A., and Kirichek, R. ``A Horizontal Federated Learning Approach to IoT Malware Traffic Detection: An Empirical Evaluation with N-BaIoT Dataset.'' \textit{ICACT Transactions on Advanced Communications Technology}, 12(3), 1494-1506, 2024.}
+\pub{Dam, Q. T., Le, V. T., \textbf{Le, Tran Duc}, Uwizeyemungu, S., and Le-Dinh, T. ``Visualizing Portable Executable Headers for Ransomware Detection: A Deep Learning-Based Approach.'' \textit{Journal of Universal Computer Science}, 30(2), 262-286, 2024.}
+\pub{\textbf{Le, Tran Duc}, Tran, T. T., Dang, K. Q., Alkanhel, R., and Muthanna, A. ``Malware spreading model for routers in Wi-Fi networks.'' \textit{IEEE Access}, 10, 61873-61891, 2022.}
+\pub{\textbf{Le, Tran Duc}, Dang, K. Q., Nguyen, Q. L. T., Alhelaly, S., and Muthanna, A. ``A Behavior-based Malware Spreading Model for Vehicle-to-Vehicle Communications in VANET Networks.'' \textit{Electronics}, 10(19), 2403, 2021.}
+\pub{\textbf{Le, Tran Duc}, Dao, M. H., and Nguyen, Q. L. T. ``Comparison of Machine Learning Algorithms for DDoS Attack Detection in SDN.'' \textit{Informatsionno-Upravliaiushchie Sistemy}, 3(106), 59-70, 2020.}
+\end{enumerate}
+
+\subsection*{Accepted / Forthcoming Articles}
+\begin{enumerate}[label={\textbf{A\arabic*.}},leftmargin=2.8em]
+\pub{\textbf{Le, Tran Duc}, Dinh, T. D., Do, P. H., and Pham, V. D. ``SAINT: Semantic Attention for Interpretable Insider Threat Detection.'' \textit{Journal of Universal Computer Science}, accepted for publication, 2026.}
+\pub{\textbf{Le, Tran Duc}, Dinh, T. D., Do, P. H., Pham, V. D., and Chu, D. A. ``Semantic Intent Drift: Robust Trajectory Anomaly Detection for Agentic Systems.'' In \textit{Second International Conference on Explainable Intelligence in Digital Twins (EIDT 2026)}, accepted for publication, 2026.}
+\pub{\textbf{Le, Tran Duc}, Le-Dinh, T., Vu, M. C., and Tran, T. C. G. ``The Epistemic Trust Triad: A Conceptual Framework for Hallucination Vulnerability in AI-Driven Education.'' In \textit{IEEE International Conference on Artificial Intelligence for a Digital and Sustainable Transition (AIDIST 2026)}, accepted for publication, 2026.}
+\end{enumerate}
+
+\subsection*{Current Journal Manuscript Pipeline}
+\subsubsection*{In Revision}
+\begin{enumerate}[label={\textbf{R\arabic*.}},leftmargin=2.8em]
+\pub{\textbf{Le, Tran Duc}. ``Public Cybersecurity Assurance Claims and Measured External Controls: A Two-Stratum Retrieval-Validation and Transportability Study.'' \textit{Computers \& Security}, in revision, 2026.}
+\pub{\textbf{Le, Tran Duc}, Dinh, Truong Duy, Nguyen, Cong Danh, and Nguyen, Thi Thu Ha. ``Runtime Threat Modeling for Enterprise GenAI: A DATM Governance Formulation.'' \textit{Information Technology and Management}, in revision, 2026.}
+\pub{\textbf{Le, Tran Duc}, Dinh, Truong Duy, Nguyen, Cong Danh, and Ninh, Thi Thu Trang. ``Post-Hoc Explainable AI for Learning-Based Phishing Detection: A Systematic Literature Review and Evidence-Maturity Taxonomy.'' \textit{Applied Intelligence}, major revision, 2026.}
+\pub{Do, Phuc Hao, Nguyen, Van Long, \textbf{Le, Tran Duc}, and Dinh, Truong Duy. ``What Federated KANs Cost and What They Actually Buy: A Controlled Study for NetFlow Intrusion Detection at Gateway Scale.'' \textit{IEEE Internet of Things Journal}, Revision 1 under review, 2026.}
+\end{enumerate}
+
+\subsubsection*{Selected Manuscripts Under Review}
+\begin{enumerate}[label={\textbf{U\arabic*.}},leftmargin=2.8em]
+\pub{\textbf{Le, Tran Duc}. ``Observability-Sensitive Cybersecurity Performance Measurement: Identified Incidents and Material Consequences.'' \textit{Information \& Management}, under review, 2026.}
+\pub{\textbf{Le, Tran Duc}. ``Exposure-Response Co-Alignment in Cybersecurity Maturity for UK SMEs: A Prespecified Criterion-Validity Study.'' \textit{Information Systems Frontiers}, under review, 2026.}
+\pub{\textbf{Le, Tran Duc}. ``Assessing Case-Centric Views for Security Analysis in Enterprise Information Systems.'' \textit{Information Systems}, under review, 2026.}
+\pub{\textbf{Le, Tran Duc}. ``Digital Breadth and Technical Cybersecurity Control Adoption in SMEs: Evidence from Independent National Business Surveys.'' \textit{Computers \& Security}, under review, 2026.}
+\pub{Dinh, Truong Duy, \textbf{Le, Tran Duc}, Do, Phuc Hao, and Pham, Van Dai. ``Predictive Risk Association Profiler: A SHAP Pipeline for SME Cybersecurity.'' \textit{Information Security Journal: A Global Perspective}, under review, 2026.}
+\pub{\textbf{Le, Tran Duc}, Dinh, Truong Duy, Nguyen, Dac Cu, and Pham, Van Dai. ``A Phase-Aware Socio-Technical Framework for Cybersecurity Awareness in Digital Transformation.'' \textit{Information Security Journal: A Global Perspective}, under review, 2026.}
+\end{enumerate}
+
+\subsection*{Conference Papers and Book Chapters}
+\begin{enumerate}[label={\textbf{C\arabic*.}},leftmargin=2.8em]
+\pub{Uwizeyemungu, S., Le-Dinh, T., and \textbf{Le, Tran Duc}. ``Competency Requirements for Cybersecurity Professionals in Canadian Job Market: Organizational Convergences and Divergences.'' In \textit{12th International Conference on Information Systems Security and Privacy (ICISSP 2026)}, SciTePress, 2026. DOI: 10.5220/0014230100004061.}
+\pub{Le-Dinh, T., \textbf{Le, Tran Duc}, and Ralyt\'e, J. ``A Methodological Framework for Designing Human-Centered Artificial Intelligence Services.'' In \textit{Advances in Conceptual Modeling (ER 2024)}, Lecture Notes in Computer Science, vol. 14932, Springer, 21-39, 2024.}
+\pub{Vu, M. C., Le-Dinh, T., \textbf{Le, Tran Duc}, and Nguyen, T. L. H. ``A Conceptual Model for AI Adoption in Financial Decision-Making: Addressing the Unique Challenges of Small and Medium-Sized Enterprises.'' In \textit{Eighth International Econometric Conference of Vietnam (ECONVN 2025)}, Ho Chi Minh City, Vietnam, 2025. arXiv:2512.04339.}
+\pub{\textbf{Le, Tran Duc}, Le-Dinh, T., Uwizeyemungu, S., Doan, X. H., and Dinh, T. D. ``SafeDocs: A Machine Learning-Based Framework for Malicious PDF Detection Tailored for SMEs.'' In \textit{RIVF International Conference on Computing and Communication Technologies}, IEEE, 295-300, 2024.}
+\pub{Tran, T. C. G., Le-Dinh, T., and \textbf{Le, Tran Duc}. ``Agentic AI Across Technologies, Applications, and Development Domains: A Systematic Literature Review.'' In \textit{International Conference on Data Analytics \& Management (ICDAM 2025)}, Lecture Notes in Networks and Systems, vol. 1603, Springer, 587-601, 2025.}
+\pub{Do, P. H., \textbf{Le, Tran Duc}, Dinh, T. D., and Pham, V. D. ``Mind the Gap: On the Practical Utility of SHAP for Deep Learning-Based Intrusion Detection.'' In \textit{RIVF International Conference on Computing and Communication Technologies}, IEEE, 364-369, 2025.}
+\pub{Do, P. H., \textbf{Le, Tran Duc}, Dinh, T. D., Pham, V. D., and Nguyen, T. L. Q. ``GT-FID: A Graph-Temporal Fusion Network for Host-Based Intrusion Detection from System Call Sequences.'' In \textit{CCIOT '25: 10th International Conference on Cloud Computing and Internet of Things}, ACM, 7-14, 2025.}
+\pub{\textbf{Le, Tran Duc}, Do, P. H., Nguyen, D. T., Phung, V. T., Nguyen, C. D., and Dinh, T. D. ``Federated Learning for Linux Malware Detection: An Experimental Study.'' In \textit{EAI/Springer Innovations in Communication and Computing}, Springer, 63-75, 2023.}
+\pub{Le, V. T., Do, P. H., Uwizeyemungu, S., Le-Dinh, T., and \textbf{Le, Tran Duc}. ``Utilizing InfoGAN and PE Header Features for Synthetic Ransomware Image Generation: An Experimental Study.'' In \textit{Future Data and Security Engineering (FDSE 2023)}, CCIS vol. 1925, Springer, 226-239, 2023.}
+\pub{\textbf{Le, Tran Duc}, Dinh, T. D., Nguyen, P. H. T., Muthanna, A., and Abd El-Latif, A. A. ``Exploring Common Malware Persistence Techniques on Windows Operating Systems for Enhanced Cybersecurity Management: Detection and Mitigation Strategies.'' In \textit{Cybersecurity Management in Education Technologies}, Taylor \& Francis, 107-149, 2023.}
+\pub{Truong, C. K., Do, P. H., and \textbf{Le, Tran Duc}. ``A Comparative Analysis of E-mail Phishing Detection Methods: A Deep Learning Perspective.'' In \textit{Artificial Intelligence for Biometrics and Cybersecurity}, IET, 149-174, 2023.}
+\pub{\textbf{Le, Tran Duc}, Le, B. L., Dinh, T. D., and Pham, V. D. ``Classification of Ransomware Families Based on Hashing Techniques.'' Lecture Notes in Networks and Systems, vol. 734, Springer, 37-49, 2023.}
+\pub{Do, P. H., \textbf{Le, Tran Duc}, Vishnevsky, V., Berezkin, A., and Kirichek, R. ``A Horizontal Federated-Learning Model for Detecting Abnormal Traffic Generated by Malware in IoT Networks.'' In \textit{25th International Conference on Advanced Communication Technology (ICACT)}, IEEE, 28-36, 2023.}
+\pub{Nguyen, H. H., Nguyen, T. G., Hoang, D. T., \textbf{Le, Tran Duc}, and Phan, T. V. ``CARS: Dynamic Cyber-attack Reaction in SDN-based Networks with Q-learning.'' In \textit{International Conference on Advanced Technologies for Communications (ATC)}, IEEE, 156-161, 2021.}
+\pub{\textbf{Le, Tran Duc}, Tai, N. D., Luong, L. B., Pham, V. D., and Kirichek, R. ``Analysis of Network Security Issues in the Join Procedure of LoRaWAN.'' In \textit{24th International Conference on Distributed Computer and Communication Networks}, 468-476, 2021.}
+\end{enumerate}
+
+\subsection*{Datasets and Preprints}
+\begin{enumerate}[label={\textbf{D\arabic*.}},leftmargin=2.8em]
+\pub{\textbf{Le, Tran Duc}. ``LWDED-v4: Large-scale Website Defacement Evaluation Dataset.'' Zenodo dataset, 2026. DOI: 10.5281/zenodo.23173126.}
+\end{enumerate}
+\vspace{-3pt}
+\begin{enumerate}[label={\textbf{P\arabic*.}},leftmargin=2.8em]
+\pub{\textbf{Le, Tran Duc}. ``Research Methodologies for Cybersecurity in Enterprise Environments: A Narrative Review, Synthesis and Executable Guide.'' arXiv preprint, 2026. arXiv:2608.24850.}
+\pub{\textbf{Le, Tran Duc}, Dinh, T. D., Do, P. H., Pham, V. D., and Nguyen, S. N. ``Beyond the Flag: A Framework for Integrating Cybersecurity Competitions into K-12 Education for Cognitive Apprenticeship and Ethical Skill Development.'' arXiv preprint, 2026. arXiv:2602.16921.}
+\end{enumerate}
+
+
+\section{Selected Research Funding}
+\textbf{Faculty Research Initiative, Principal Investigator} \cvdate{2026 to 2027}\\
+Office of Research and Sponsored Programs (ORSP), University of Wisconsin-Stout Polytechnic.\\
+Project: \textit{Building Reliable Safeguards for AI-Generated Network Change}.
+
+\vspace{-1.5pt}
+\textbf{Chancellor's Fund for Teaching Excellence and Student Success, Principal Investigator} \cvdate{2026 to 2027}\\
+University of Wisconsin-Stout Polytechnic.\\
+Project: \textit{AI-Assisted Computer Networking Lab Development and Validation for Applied Student Learning}.
+
+\vspace{-1.5pt}
+\textbf{Young Researcher Grant (T2021-02-06), Principal Investigator} \cvdate{2020 to 2021}\\
+University of Science and Technology, The University of Danang.\\
+Project: \textit{Malware Spreading Model for Wi-Fi Networks}.
+
+\vspace{-1.5pt}
+\textbf{NAFOSTED Grant (102.01-2019.322)} \cvdate{2019 to 2022}\\
+National Foundation for Science and Technology Development, Vietnam.\\
+Project: \textit{AI-Driven Cyberattack Detection for Future SDN-Based Networks}. Role: core project member; research ideas and manuscript development.
+
+\vspace{-1.5pt}
+\Needspace{4\baselineskip}
+\textbf{Science and Technology Research Grant (41/HDKHCN/2021)} \cvdate{2021 to 2023}\\
+Funded by Quang Nam Province, Vietnam.\\
+Project: \textit{Construction of a Database and Intelligent Management System for Biodiversity of Plant Communities in Special Forest Areas of Quang Nam Province}. Role: core project member; network/server configuration, technical contributions, and reporting.
+
+\vspace{-1.5pt}
+\textbf{Science and Technology Research Grant (36/HDKHCN/2020)} \cvdate{2020 to 2023}\\
+Funded by Danang City, Vietnam.\\
+Project: \textit{Research on the Development of an Intelligent Biodiversity Management System for Plant Communities in Danang City}. Role: core project member; network/server configuration, technical contributions, and reporting.
+
+\Needspace{10\baselineskip}
+\section{Research Leadership and Student Mentoring}
+\textbf{Founder, NetSec-ITDUT Lab} \cvdate{2020 to Dec. 2022}\\
+University of Science and Technology, The University of Danang.
+\begin{itemize}
+    \item Founded and led a student-centered network-security research group involving senior undergraduates, collaborators from other universities, and R\&D engineers.
+    \item Supervised research in network security, malware analysis, IoT/LoRa security, intrusion detection, and related applied cybersecurity topics.
+    \item Supervised master's work, undergraduate scientific research, course projects, and capstone projects; supported student participation in cybersecurity activities and CTF-style learning.
+\end{itemize}
+
+\Needspace{6\baselineskip}
+\section{Honors and Awards}
+\begin{itemize}
+    \item Outstanding Paper Award, ICACNGC 2022.
+    \item Outstanding Paper Award, International Conference on Advanced Communication Technology (ICACT), 2020.
+\end{itemize}
+
+\section{Professional and Academic Service}
+\textbf{Editorial Board Service:} Editorial Board Member, \textit{Journal of Universal Computer Science} (J.UCS) \cvdate{2026 to Present}
+
+\vspace{3pt}
+\textbf{Selected Journal Reviewer Service:} Computers \& Security; ACM Computing Surveys; IEEE Access; Engineering Applications of Artificial Intelligence; The Journal of Supercomputing; Transactions on Emerging Telecommunications Technologies; International Journal of Communication Systems; PeerJ Computer Science; Journal of Computer Virology and Hacking Techniques; Journal of Cybersecurity; Journal of Cybersecurity and Privacy; Security and Privacy; Applied Computational Intelligence and Soft Computing; Information; Systems; SN Computer Science; Journal of Telecommunications and the Digital Economy; Wireless Networks.
+
+\vspace{3pt}
+\textbf{Conference / Program Committee Service:}
+\begin{itemize}
+    \item Program Committee, ACM Conference on Computer and Communications Security (CCS) Poster/Demonstration Sessions, 2025.
+    \item Reviewer, Americas Conference on Information Systems (AMCIS), 2025.
+    \item Reviewer: CITA 2025 and 2024; DCCN 2024; RIVF 2023; CITA 2023 and 2022; FDSE 2023; MaDaIN 2021 and 2020; and other networking/computing venues.
+    \item Organizing Committee, MaDaIN 2021 and MaDaIN 2020.
+\end{itemize}
+
+\textbf{Institutional Service, University of Wisconsin-Stout Polytechnic:}
+\begin{itemize}
+    \item Faculty search committees for computer networking / computing positions.
+    \item ABET-related course evidence and accreditation support.
+    \item Academic advising and student career preparation.
+    \item Departmental colloquium and program-support activities.
+\end{itemize}
+
+\section{Professional Certifications and Selected Technical Training}
+\begin{itemize}
+    \item Cisco Certified Specialist, Enterprise Core (350-401 ENCOR), Cisco, 2025.
+    \item Cisco Certified Network Associate (CCNA), Cisco, 2024.
+    \item Certified in Cybersecurity (CC), ISC2, 2024.
+    \item Penetration Testing, Incident Response and Forensics, IBM Skills Network, 2023.
+    \item Splunk Search Expert 101, Splunk, 2023.
+    \item Hands-on Introduction to Linux Commands and Shell Scripting, IBM, 2023.
+\end{itemize}
+
+\section{Technical Expertise}
+\textbf{Organizational cyber risk:} NIST-aligned cyber risk scoring, security capability prioritization for SMEs, security awareness, user behavior analytics, zero-trust adoption.\\
+\textbf{Cybersecurity:} network security, intrusion detection, malware analysis, malware traffic analysis, penetration testing, security analytics, IoT/IIoT security, cyber defense, explainable AI for security, agentic/multi-agent security.\\
+\textbf{Networking and systems:} TCP/IP, routing and switching, WLAN, SDN, IoT/LoRa, network administration, Linux, network simulation/emulation, packet analysis, troubleshooting.\\
+\textbf{Research methods:} machine learning/deep learning, federated learning, graph learning, quantitative experimentation, secondary survey-data analysis, systematic/narrative literature synthesis, bibliometric analysis, model evaluation, and applied cybersecurity analytics.
+
+\end{document}
