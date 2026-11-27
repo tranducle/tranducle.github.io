@@ -9,6 +9,8 @@ permalink: /publications/
 
 **2026**
 
+[85] **Le, Tran Duc**, Arifuzzaman, Mohammad, Bao, Yida, Dinh, Truong Duy. [DNSAGuard: Leakage-aware evaluation of identifier-stripped packet-size and inter-arrival-time sequences for DNS over HTTPS tunneling detection](https://www.sciencedirect.com/science/article/pii/S1389128626009680). _Computer Networks_, Vol. 293, 112956 (2027), DOI: 10.1016/j.comnet.2026.112956.
+
 [84] **Le, Tran Duc**, Do, Phuc Hao, Dinh, Truong Duy, Pham, Van Dai, Nguyen, Thi Le Quyen. [Proportionate defense: a NIST‑aligned cyber risk scoring model for resource-constrained enterprises](https://www.tandfonline.com/doi/epdf/10.1080/17517575.2026.2750207?needAccess=true)._Enterprise Information Systems_, DOI: 10.1080/17517575.2026.2750207.
 
 [83] **Le, Tran Duc**, Dinh, Truong Duy. [Security-by-Transformation: A Capability Prioritization Framework for Resource-Constrained SMEs](https://jtde.telsoc.org/index.php/jtde/article/view/1480)._Journal of Telecommunications and the Digital Economy_, DOI: 10.18080/jtde.v14n3.1480.
