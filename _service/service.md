@@ -7,6 +7,8 @@ permalink: /service/
 • [Journal of Universal Computer Science (J.UCS)](https://www.jucs.org/) (2026 – Present)
 
 **Journal Reviewer**  
+• [European Journal of Education](https://onlinelibrary.wiley.com/journal/14653435)
+
 • [Intelligent Automation & Soft Computing](https://www.techscience.com/journal/iasc)
 
 • [Applied Computational Intelligence and Soft Computing](https://onlinelibrary.wiley.com/journal/4795)
