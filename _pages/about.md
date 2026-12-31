@@ -24,6 +24,8 @@ My full CV is available here: [CV (PDF)](/files/CV_Tran_Duc_Le.pdf). Feel free t
 
 ---------------------------------------------------------------
 📢 **NEWS**  
+🎉 2026/12/31: I'm excited to share that our paper "_The Epistemic Trust Triad: A Conceptual Framework for Hallucination Vulnerability in AI-Driven Education_" has been published in the proceedings of the [2026 International Conference on Artificial Intelligence for a Digital and Sustainable Transition (AIDIST)](https://ieeexplore.ieee.org/document/11855387), IEEE, 2026.
+
 🎉 2026/11/26: I'm excited to share that our paper "_DNSAGuard: Leakage-aware evaluation of identifier-stripped packet-size and inter-arrival-time sequences for DNS over HTTPS tunneling detection_" has been published in the journal [Computer Networks](https://www.sciencedirect.com/science/article/pii/S1389128626009680), Vol. 293 (2027).
 
 🎉 2026/11/09: I'm excited to share that our paper "_Proportionate defense: a NIST‑aligned cyber risk scoring model for resource-constrained enterprises_" has been published in the journal [Enterprise Information Systems](https://www.tandfonline.com/doi/epdf/10.1080/17517575.2026.2750207?needAccess=true), 2026.

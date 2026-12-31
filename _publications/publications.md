@@ -9,6 +9,8 @@ permalink: /publications/
 
 **2026**
 
+[86] **Le, Tran Duc**, Le-Dinh, Thang, Vu, Manh Chien, Tran, Thi Chau Giang. [The Epistemic Trust Triad: A Conceptual Framework for Hallucination Vulnerability in AI-Driven Education](https://ieeexplore.ieee.org/document/11855387). _In 2026 International Conference on Artificial Intelligence for a Digital and Sustainable Transition (AIDIST)_, IEEE, 1-8, 2026, DOI: 10.1109/AIDIST70803.2026.11855387.
+
 [85] **Le, Tran Duc**, Arifuzzaman, Mohammad, Bao, Yida, Dinh, Truong Duy. [DNSAGuard: Leakage-aware evaluation of identifier-stripped packet-size and inter-arrival-time sequences for DNS over HTTPS tunneling detection](https://www.sciencedirect.com/science/article/pii/S1389128626009680). _Computer Networks_, Vol. 293, 112956 (2027), DOI: 10.1016/j.comnet.2026.112956.
 
 [84] **Le, Tran Duc**, Do, Phuc Hao, Dinh, Truong Duy, Pham, Van Dai, Nguyen, Thi Le Quyen. [Proportionate defense: a NIST‑aligned cyber risk scoring model for resource-constrained enterprises](https://www.tandfonline.com/doi/epdf/10.1080/17517575.2026.2750207?needAccess=true)._Enterprise Information Systems_, DOI: 10.1080/17517575.2026.2750207.
