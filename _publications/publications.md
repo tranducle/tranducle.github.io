@@ -1,6 +1,7 @@
 ---
 layout: page
-title: Publications
+title: "Publications | Tran Duc Le, UW-Stout"
+description: "Publications by Tran Duc Le on network security, malware analysis, cybersecurity analytics, and AI for security."
 permalink: /publications/
 ---
 

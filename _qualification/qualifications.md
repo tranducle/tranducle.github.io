@@ -1,6 +1,7 @@
 ---
 layout: page
-title: Certifications
+title: "Certifications | Tran Duc Le"
+description: "Certifications held by Tran Duc Le, including Cisco CCNP and CCNA and ISC2 Certified in Cybersecurity."
 permalink: /qualification/
 ---
 **CERTIFICATIONS**  

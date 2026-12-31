@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "TDL's Homepage"
-title_separator          : "-"
+title                    : "Tran Duc Le"
+title_separator          : "|"
 name                     : &name "Tran Duc Le"
-description              : &description "I try my best to become a good person."
+description              : &description "Tran Duc Le is an Assistant Professor of Cybersecurity at the University of Wisconsin-Stout Polytechnic, researching network security, malware analysis, and cybersecurity analytics."
 url                      : https://tranducle.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "tranducle/tranducle.github.io"
@@ -50,7 +50,7 @@ atom_feed:
   path                   : # blank (default) uses feed.xml
 
 # SEO Related
-google_site_verification :
+google_site_verification : "vhmTJg1Sf1-aVhC_7_vctlqMVhDoS4ZtC2uwyeCEVUA"
 bing_site_verification   :
 alexa_site_verification  :
 yandex_site_verification :
@@ -62,13 +62,18 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "research_network_systems_security.png" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : "Person"
+  name                   : "Tran Duc Le"
+  links:
+    - "https://orcid.org/0000-0003-3735-0314"
+    - "https://scholar.google.com/citations?user=6nGP2ysAAAAJ&hl=en"
+    - "https://www.linkedin.com/in/tranducle/"
+    - "https://www.researchgate.net/profile/Tran-Duc-Le"
+    - "https://github.com/tranducle"
 
 
 # Analytics
@@ -96,14 +101,14 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : 
+  github           : "tranducle"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         : "tranducle"
-  orcid            : "https://orcid.org/my-orcid?orcid=0000-0003-3735-0314"
+  orcid            : "https://orcid.org/0000-0003-3735-0314"
   cv               : "/files/CV_Tran_Duc_Le.pdf"
   pinterest        :
   soundcloud       :

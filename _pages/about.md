@@ -1,7 +1,8 @@
 ---
 permalink: /
-title: "Tran Duc Le"
-excerpt: "About me"
+title: "Tran Duc Le | Assistant Professor of Cybersecurity, UW-Stout"
+description: "Tran Duc Le is an Assistant Professor of Cybersecurity at UW-Stout Polytechnic. Research: network security, malware analysis, and cybersecurity analytics."
+excerpt: "Assistant Professor of Cybersecurity at UW-Stout Polytechnic"
 author_profile: true
 redirect_from: 
   - /about/

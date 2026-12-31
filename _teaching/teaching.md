@@ -1,6 +1,7 @@
 ---
 layout: page
-title: Teaching
+title: "Teaching | Tran Duc Le, UW-Stout"
+description: "Teaching by Tran Duc Le at UW-Stout: computer networks, network administration, network security, malware analysis, and penetration testing."
 permalink: /teaching/
 ---
 
