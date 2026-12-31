@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Research | Tran Duc Le, Cybersecurity at UW-Stout"
+title: "Research"
+seo_title: "Research | Tran Duc Le, Cybersecurity at UW-Stout"
 description: "Research by Tran Duc Le on network and systems security, deployable security analytics, and AI-enabled cyber defense."
 permalink: /research/
 ---

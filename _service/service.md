@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Service | Tran Duc Le"
+title: "Service"
+seo_title: "Service | Tran Duc Le"
 description: "Academic service by Tran Duc Le: editorial board membership, journal and conference reviewing in cybersecurity and computing."
 permalink: /service/
 ---
